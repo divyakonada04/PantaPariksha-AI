@@ -158,6 +158,7 @@ This project was developed collaboratively by:
 - Harika Bantupalli
 
 ---
+
 👩‍💻 Developed With
 
 Built with the aim of combining Artificial Intelligence and technology to support smarter farming decisions.
