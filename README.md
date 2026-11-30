@@ -146,7 +146,14 @@ The frontend can also be accessed through its configured Docker container when t
 The goal of PantaPariksha AI is to make farming-related information and decision support more accessible through AI-powered technology, voice interaction and a user-friendly platform.
 
 ---
+👥 Team Members
 
+This project was developed collaboratively by:
+
+- Divya Konada
+- Harika Bantupalli
+
+---
 👩‍💻 Developed With
 
 Built with the aim of combining Artificial Intelligence and technology to support smarter farming decisions.
