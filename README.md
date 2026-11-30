@@ -41,17 +41,21 @@ Docker| Containerization
 
 📂 Project Structure
 
-PantaPariksha-AI/
+wisper/
+├── backend/
+│   ├── src/
+│   ├── Dockerfile
+│   ├── .dockerignore
+│   └── .env.example
 │
 ├── frontend/
 │   ├── src/
-│   ├── public/
-│   └── package.json
+│   ├── Dockerfile
+│   ├── nginx.conf
+│   └── .dockerignore
 │
-├── backend/
-│   ├── src/
-│   └── package.json
-│
+├── docker-compose.yml
+├── .gitignore
 └── README.md
 
 ---
@@ -71,11 +75,11 @@ Install the following tools before running the project:
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone = https://github.com/divyakonada04/PantaPariksha-AI
 
 2. Navigate to the project directory
 
-cd PantaPariksha-AI
+cd wisper
 
 3. Start the Backend
 
